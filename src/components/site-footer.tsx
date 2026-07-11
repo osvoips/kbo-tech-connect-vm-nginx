@@ -1,11 +1,13 @@
 import { Link } from "@tanstack/react-router";
-import { Mail, Phone, MessageCircle } from "lucide-react";
+import { Mail, Phone, MessageCircle, Instagram } from "lucide-react";
 import { services } from "@/lib/services";
 import {
   EMAIL,
   PHONE_PRIMARY_DISPLAY,
   PHONE_SECONDARY_DISPLAY,
   whatsappUrl,
+  INSTAGRAM_URL,
+  INSTAGRAM_HANDLE,
 } from "@/lib/contact";
 
 export function SiteFooter() {
@@ -22,8 +24,8 @@ export function SiteFooter() {
             </span>
           </div>
           <p className="mt-4 max-w-xs text-sm text-muted-foreground">
-            Engenharia em automação industrial e predial, elétrica, telecom, SDAI e manutenção.
-            Projeto, execução e manutenção com padrão técnico.
+            Execução e integração de sistemas elétricos e especiais — elétrica, sistemas especiais,
+            automação e telecom. Parceiro estratégico: Fujitec Tecnologia.
           </p>
         </div>
 
@@ -48,6 +50,7 @@ export function SiteFooter() {
           <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Empresa</div>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link to="/sobre" className="hover:text-primary">Sobre a KBO</Link></li>
+            <li><Link to="/projetos" className="hover:text-primary">Projetos</Link></li>
             <li><Link to="/orcamento" className="hover:text-primary">Solicitar orçamento</Link></li>
           </ul>
         </div>
@@ -76,13 +79,26 @@ export function SiteFooter() {
                 {EMAIL}
               </a>
             </li>
+            {INSTAGRAM_URL && (
+              <li>
+                <a
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 hover:text-primary"
+                >
+                  <Instagram size={16} className="text-primary" />
+                  @{INSTAGRAM_HANDLE.replace(/^@/, "")}
+                </a>
+              </li>
+            )}
           </ul>
         </div>
       </div>
       <div className="border-t border-border/60">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <span>© {new Date().getFullYear()} KBO Sistemas. Todos os direitos reservados.</span>
-          <span>Automação · Elétrica · Telecom · SDAI · Manutenção</span>
+          <span>Elétrica · Sistemas Especiais · Automação · Telecom</span>
         </div>
       </div>
     </footer>
