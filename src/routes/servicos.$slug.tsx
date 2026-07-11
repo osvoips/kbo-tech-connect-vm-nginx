@@ -95,7 +95,7 @@ function ServicePage() {
 
           <h3 className="mt-10 font-display text-xl font-semibold">O que entregamos</h3>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-            {service.bullets.map((b) => (
+            {service.bullets.map((b: string) => (
               <li key={b} className="flex items-start gap-3 rounded-lg border border-border bg-card p-4">
                 <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-primary" />
                 <span className="text-sm">{b}</span>
