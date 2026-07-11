@@ -117,7 +117,7 @@ function ProjectPage() {
 
           <h2 className="mt-10 font-display text-2xl font-bold">Escopo executado</h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-            {project.scope.map((b) => (
+            {project.scope.map((b: string) => (
               <li key={b} className="flex items-start gap-3 rounded-lg border border-border bg-card p-4">
                 <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-primary" />
                 <span className="text-sm">{b}</span>
@@ -127,7 +127,7 @@ function ProjectPage() {
 
           <h2 className="mt-10 font-display text-2xl font-bold">Diferenciais na execução</h2>
           <ul className="mt-5 space-y-3">
-            {project.diferenciais.map((d) => (
+            {project.diferenciais.map((d: string) => (
               <li key={d} className="flex items-start gap-3">
                 <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-primary" />
                 <span className="text-sm">{d}</span>
