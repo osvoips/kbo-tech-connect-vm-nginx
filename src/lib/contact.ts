@@ -7,8 +7,8 @@ export const COMPANY = "KBO Sistemas";
 
 // Instagram: preencher com o @ quando o cliente informar.
 // Enquanto estiver vazio, o link não é renderizado no header/footer.
-export const INSTAGRAM_HANDLE = "";
-export const INSTAGRAM_URL = INSTAGRAM_HANDLE
+export const INSTAGRAM_HANDLE: string = "";
+export const INSTAGRAM_URL: string = INSTAGRAM_HANDLE
   ? `https://instagram.com/${INSTAGRAM_HANDLE.replace(/^@/, "")}`
   : "";
 
