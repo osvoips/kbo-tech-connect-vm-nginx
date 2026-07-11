@@ -63,6 +63,9 @@ export function SiteHeader() {
           <Link to="/sobre" className={navBase} activeProps={{ className: "text-primary" }}>
             Sobre
           </Link>
+          <Link to="/projetos" className={navBase} activeProps={{ className: "text-primary" }}>
+            Projetos
+          </Link>
           <Link to="/orcamento" className={navBase} activeProps={{ className: "text-primary" }}>
             Contato
           </Link>
@@ -106,6 +109,9 @@ export function SiteHeader() {
             ))}
             <Link to="/sobre" className="rounded px-2 py-2 text-sm hover:bg-secondary" onClick={() => setOpen(false)}>
               Sobre
+            </Link>
+            <Link to="/projetos" className="rounded px-2 py-2 text-sm hover:bg-secondary" onClick={() => setOpen(false)}>
+              Projetos
             </Link>
             <Link
               to="/orcamento"

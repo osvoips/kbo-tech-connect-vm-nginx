@@ -3,6 +3,7 @@ import eletricaImg from "@/assets/eletrica.jpg";
 import telecomImg from "@/assets/telecom.jpg";
 import sdaiImg from "@/assets/sdai.jpg";
 import manutencaoImg from "@/assets/manutencao.jpg";
+import sistemasEspeciaisImg from "@/assets/sistemas-especiais.jpg";
 
 export interface Service {
   slug: string;
@@ -13,62 +14,86 @@ export interface Service {
   bullets: string[];
   image: string;
   icon: string;
+  /** Área principal do portfólio 2026, ou serviço complementar. */
+  featured?: boolean;
 }
 
 export const services: Service[] = [
   {
-    slug: "automacao-industrial-predial",
-    title: "Automação Industrial e Predial",
-    tagline: "Controle inteligente para plantas e edifícios",
+    slug: "eletrica",
+    title: "Elétrica",
+    tagline: "Infraestrutura elétrica executada com padrão de engenharia",
     short:
-      "Projetos e integração de CLPs, IHMs, SCADA e automação predial para operações mais eficientes e seguras.",
+      "Infraestrutura elétrica, montagem de painéis e lançamento e organização de cabos para indústria, prédios e obras de alto padrão.",
     description:
-      "Desenvolvemos soluções completas de automação para linhas de produção, utilidades e sistemas prediais. Da engenharia de detalhamento à programação de CLPs e supervisórios, entregamos processos estáveis, monitorados e prontos para escalar.",
+      "Executamos toda a infraestrutura elétrica do seu projeto — de eletrocalhas, leitos e perfilados à montagem de quadros e painéis, com lançamento, identificação e organização de cabos dentro das normas ABNT e NR-10. Cada obra é entregue testada, documentada e com acabamento de alto padrão.",
     bullets: [
-      "Programação de CLPs (Siemens, Rockwell, Schneider, WEG)",
-      "Supervisórios SCADA e IHMs",
-      "Automação predial (HVAC, iluminação, acessos)",
-      "Retrofit de painéis e modernização de plantas",
-      "Integração com ERP/MES e IoT industrial",
-    ],
-    image: automacaoImg,
-    icon: "cpu",
-  },
-  {
-    slug: "sistemas-eletricos",
-    title: "Sistemas Elétricos",
-    tagline: "Energia dimensionada, instalada e certificada",
-    short:
-      "Projetos, instalação e adequação de sistemas elétricos de baixa e média tensão, com laudos NR-10 e SPDA.",
-    description:
-      "Executamos instalações elétricas industriais, comerciais e prediais com rigor técnico, das entradas de energia aos quadros de distribuição. Trabalhamos dentro das NBRs e NR-10, garantindo segurança operacional e eficiência energética.",
-    bullets: [
-      "Projetos elétricos BT e MT",
-      "Montagem e retrofit de painéis (CCM/QGBT)",
-      "Aterramento e SPDA",
-      "Laudos e adequações NR-10",
-      "Eficiência energética e correção de fator de potência",
+      "Infraestrutura elétrica (eletrocalhas, leitos, perfilados e tubulações)",
+      "Montagem de quadros e painéis elétricos",
+      "Lançamento, identificação e organização de cabos",
+      "Instalação de luminárias, tomadas e pontos de força",
+      "Adequações e laudos NR-10",
     ],
     image: eletricaImg,
     icon: "zap",
+    featured: true,
+  },
+  {
+    slug: "sistemas-especiais",
+    title: "Sistemas Especiais",
+    tagline: "CFTV, controle de acesso e redes integradas",
+    short:
+      "CFTV, controle de acesso, redes estruturadas e organização de racks para empresas, salas de reunião e áreas restritas.",
+    description:
+      "Projetamos e instalamos sistemas especiais que protegem, controlam e conectam o seu ambiente. Trabalhamos com CFTV IP, controle de acesso, redes estruturadas e organização de racks e patch panels, garantindo padronização, alto padrão de acabamento e comissionamento documentado.",
+    bullets: [
+      "CFTV IP (câmeras, gravadores e monitoramento)",
+      "Controle de acesso (biometria, cartões e fechaduras eletrônicas)",
+      "Redes estruturadas (Cat.6 / Cat.6A / fibra)",
+      "Organização de racks, patch panels e switches",
+      "Padronização de patch cords (cor e metragem)",
+    ],
+    image: sistemasEspeciaisImg,
+    icon: "shield-alert",
+    featured: true,
+  },
+  {
+    slug: "automacao",
+    title: "Automação",
+    tagline: "Automação residencial e industrial, integrada de ponta a ponta",
+    short:
+      "Automação residencial e industrial, integração de sistemas e montagem de painéis de comando para operações mais eficientes.",
+    description:
+      "Da residência inteligente à planta industrial, entregamos soluções de automação que integram elétrica, iluminação, climatização, segurança e sistemas produtivos. Projetamos, montamos e comissionamos painéis de comando e integrações que colocam o cliente no controle da operação.",
+    bullets: [
+      "Automação residencial (iluminação, climatização, acessos, cenários)",
+      "Automação industrial (CLPs, IHMs e supervisórios)",
+      "Integração de sistemas (elétrica, HVAC, segurança, TI)",
+      "Montagem de painéis de automação",
+      "Comissionamento e documentação técnica",
+    ],
+    image: automacaoImg,
+    icon: "cpu",
+    featured: true,
   },
   {
     slug: "telecom",
-    title: "Telecom e Cabeamento",
-    tagline: "Redes rápidas, estruturadas e certificadas",
+    title: "Telecom",
+    tagline: "Infraestrutura de rede com cabos certificados",
     short:
-      "Cabeamento estruturado, fibra óptica e infraestrutura de telecom para empresas e data centers.",
+      "Infraestrutura de rede, passagem e organização de cabos e certificação de links para empresas que precisam de conectividade confiável.",
     description:
-      "Projetamos e implantamos redes de dados e voz com cabeamento estruturado categoria 6/6A e fibra óptica monomodo/multimodo. Fornecemos certificação completa dos links, garantindo desempenho e conformidade com as normas EIA/TIA.",
+      "Implantamos a infraestrutura de telecom de ponta a ponta: eletrocalhas, dutos, passagem e organização de cabos, terminações e certificação. Cada link é testado e documentado, garantindo desempenho e conformidade com as normas EIA/TIA.",
     bullets: [
-      "Cabeamento estruturado Cat.6 / Cat.6A / Cat.7",
-      "Fibra óptica: fusão, terminação e certificação",
-      "Racks, DIOs e organização de infraestrutura",
-      "Redes Wi-Fi corporativas e site survey",
-      "CFTV IP e controle de acesso",
+      "Infraestrutura de rede (eletrocalhas, dutos, perfilados)",
+      "Passagem e organização de cabos",
+      "Certificação de cabos metálicos e ópticos",
+      "Fusão e terminação de fibra óptica",
+      "Documentação de links e as-built",
     ],
     image: telecomImg,
     icon: "network",
+    featured: true,
   },
   {
     slug: "sdai",
@@ -86,7 +111,7 @@ export const services: Service[] = [
       "Manutenção preventiva e corretiva",
     ],
     image: sdaiImg,
-    icon: "shield-alert",
+    icon: "shield",
   },
   {
     slug: "manutencao-residencial",
