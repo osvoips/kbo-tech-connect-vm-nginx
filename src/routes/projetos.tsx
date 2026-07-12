@@ -47,18 +47,19 @@ function ProjetosPage() {
               key={p.slug}
               to="/projetos/$slug"
               params={{ slug: p.slug }}
-              className="group overflow-hidden rounded-2xl border border-border bg-card transition hover:border-primary/60 hover:shadow-[var(--shadow-elevated)]"
+              className="group overflow-hidden rounded-3xl border border-border/70 bg-card transition hover:border-primary/60 hover:shadow-[var(--shadow-elevated)]"
             >
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
                   src={p.image}
                   alt={p.title}
                   loading="lazy"
+                  decoding="async"
                   width={1280}
                   height={800}
-                  className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                  className="h-full w-full object-cover object-center transition duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-card via-card/30 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-card via-card/20 to-transparent" />
                 <div className="absolute left-4 top-4 rounded-md bg-primary/90 px-2 py-1 text-[10px] font-semibold uppercase tracking-widest text-primary-foreground">
                   Case KBO
                 </div>

@@ -12,7 +12,7 @@ import {
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border/60 bg-[color:var(--surface)]">
+    <footer className="border-t border-border/60 bg-[color:var(--surface)]/95">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-4 lg:px-8">
         <div>
           <div className="flex items-center gap-2">
@@ -23,7 +23,7 @@ export function SiteFooter() {
               KBO <span className="text-primary">Sistemas</span>
             </span>
           </div>
-          <p className="mt-4 max-w-xs text-sm text-muted-foreground">
+          <p className="mt-4 max-w-xs text-sm leading-6 text-muted-foreground">
             Execução e integração de sistemas elétricos e especiais — elétrica, sistemas especiais,
             automação e telecom. Parceiro estratégico: Fujitec Tecnologia.
           </p>

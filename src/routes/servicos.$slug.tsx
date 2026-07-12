@@ -61,7 +61,8 @@ function ServicePage() {
             alt={service.title}
             width={1280}
             height={800}
-            className="h-full w-full object-cover opacity-30"
+            className="h-full w-full object-cover object-center opacity-30"
+            style={{ objectPosition: "center 30%" }}
           />
           <div className="absolute inset-0" style={{ background: "var(--gradient-hero)" }} />
           <div className="absolute inset-0 bg-grid opacity-40" />
@@ -80,14 +81,16 @@ function ServicePage() {
 
       <section className="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 lg:grid-cols-5 lg:px-8">
         <div className="lg:col-span-3">
-          <div className="overflow-hidden rounded-2xl border border-border">
+          <div className="overflow-hidden rounded-3xl border border-border/70 shadow-[var(--shadow-elevated)]">
             <img
               src={service.image}
               alt={service.title}
               loading="lazy"
+              decoding="async"
               width={1280}
               height={800}
-              className="w-full object-cover"
+              className="w-full object-cover object-center"
+              style={{ objectPosition: "center 30%" }}
             />
           </div>
           <h2 className="mt-10 font-display text-2xl font-bold">Sobre o serviço</h2>

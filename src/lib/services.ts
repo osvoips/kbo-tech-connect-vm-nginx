@@ -1,16 +1,16 @@
-import eletricaAsset from "@/assets/kbo-eletrica-quadro.jpg.asset.json";
-import sistemasAsset from "@/assets/kbo-sinalizacao.jpg.asset.json";
-import automacaoAsset from "@/assets/kbo-equipe-automacao.jpg.asset.json";
-import telecomAsset from "@/assets/kbo-racks.jpg.asset.json";
-import sdaiAsset from "@/assets/kbo-painel-servidores.jpg.asset.json";
-import manutencaoAsset from "@/assets/kbo-residencial-tecnicos.jpg.asset.json";
+import eletricaAsset from "@/assets/kbo-eletrica-quadro.jpg";
+import sistemasAsset from "@/assets/kbo-sinalizacao.jpg";
+import automacaoAsset from "@/assets/kbo-equipe-automacao.jpg";
+import telecomAsset from "@/assets/kbo-racks.jpg";
+import sdaiAsset from "@/assets/kbo-painel-servidores.jpg";
+import manutencaoAsset from "@/assets/kbo-residencial-tecnicos.jpg";
 
-const eletricaImg = eletricaAsset.url;
-const sistemasEspeciaisImg = sistemasAsset.url;
-const automacaoImg = automacaoAsset.url;
-const telecomImg = telecomAsset.url;
-const sdaiImg = sdaiAsset.url;
-const manutencaoImg = manutencaoAsset.url;
+const eletricaImg = eletricaAsset;
+const sistemasEspeciaisImg = sistemasAsset;
+const automacaoImg = automacaoAsset;
+const telecomImg = telecomAsset;
+const sdaiImg = sdaiAsset;
+const manutencaoImg = manutencaoAsset;
 
 export interface Service {
   slug: string;

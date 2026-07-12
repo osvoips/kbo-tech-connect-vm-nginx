@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { services } from "@/lib/services";
-import kboLogo from "@/assets/kbo-logo-header.png.asset.json";
+import kboLogo from "@/assets/kbo-logo-header.png";
 
 const navBase =
   "text-sm font-medium text-foreground/80 hover:text-foreground transition-colors";
@@ -16,9 +16,10 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center">
           <img
-            src={kboLogo.url}
+            src={kboLogo}
             alt="KBO Sistemas"
-            className="h-9 w-auto object-contain"
+            className="h-9 w-auto object-contain drop-shadow-sm"
+            decoding="async"
           />
         </Link>
 

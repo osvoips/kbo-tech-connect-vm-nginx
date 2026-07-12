@@ -103,7 +103,7 @@ function OrcamentoPage() {
       <section className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-5 lg:px-8">
         <form
           onSubmit={submit}
-          className="lg:col-span-3 rounded-2xl border border-border bg-card p-6 sm:p-8"
+          className="lg:col-span-3 rounded-3xl border border-border/70 bg-card p-6 shadow-[var(--shadow-elevated)] sm:p-8"
           noValidate
         >
           <div className="grid gap-5 sm:grid-cols-2">
@@ -214,7 +214,7 @@ function OrcamentoPage() {
         </form>
 
         <aside className="lg:col-span-2 space-y-6">
-          <div className="rounded-2xl border border-border bg-[color:var(--surface)] p-6">
+          <div className="rounded-3xl border border-border/70 bg-[color:var(--surface)]/90 p-6 shadow-[var(--shadow-elevated)]">
             <div className="text-xs uppercase tracking-[0.2em] text-primary">Fale direto</div>
             <h3 className="mt-2 font-display text-xl font-bold">Prefere ligar ou chamar no chat?</h3>
             <ul className="mt-5 space-y-4 text-sm">
@@ -253,7 +253,7 @@ function OrcamentoPage() {
               </li>
             </ul>
           </div>
-          <div className="rounded-2xl border border-border bg-card p-6">
+          <div className="rounded-3xl border border-border/70 bg-card p-6 shadow-[var(--shadow-elevated)]">
             <h3 className="font-display font-semibold">Nossos serviços</h3>
             <ul className="mt-3 space-y-2 text-sm">
               {services.map((s) => (

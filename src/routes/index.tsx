@@ -13,7 +13,7 @@ import {
   Clock,
   Handshake,
 } from "lucide-react";
-import heroAsset from "@/assets/kbo-banner.png.asset.json";
+import heroAsset from "@/assets/kbo-banner.png";
 import { services } from "@/lib/services";
 import { projects } from "@/lib/projects";
 import { whatsappUrl, PHONE_PRIMARY_DISPLAY } from "@/lib/contact";
@@ -60,9 +60,12 @@ function Index() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src={heroAsset.url}
+            src={heroAsset}
             alt="KBO Sistemas — Tecnologia que transforma o seu negócio"
-            className="h-full w-full object-cover opacity-60"
+            className="h-full w-full object-cover object-center opacity-60"
+            style={{ objectPosition: "center 25%" }}
+            loading="eager"
+            decoding="async"
           />
           <div className="absolute inset-0" style={{ background: "var(--gradient-hero)" }} />
           <div className="absolute inset-0 bg-grid opacity-40" />
@@ -147,9 +150,10 @@ function Index() {
                     src={s.image}
                     alt={s.title}
                     loading="lazy"
+                    decoding="async"
                     width={1280}
                     height={800}
-                    className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                    className="h-full w-full object-cover object-center transition duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-card via-card/40 to-transparent" />
                   <div className="absolute left-4 top-4 grid h-10 w-10 place-items-center rounded-md bg-primary text-primary-foreground shadow-[var(--shadow-glow)]">
@@ -187,7 +191,7 @@ function Index() {
                     key={s.slug}
                     to="/servicos/$slug"
                     params={{ slug: s.slug }}
-                    className="group flex items-start gap-4 rounded-xl border border-border bg-background/60 p-4 transition hover:border-primary/50"
+                    className="group flex items-start gap-4 rounded-2xl border border-border/70 bg-background/70 p-4 transition hover:border-primary/50"
                   >
                     <span className="grid h-10 w-10 shrink-0 place-items-center rounded-md bg-primary/15 text-primary">
                       <Icon size={18} />
@@ -209,7 +213,7 @@ function Index() {
       </section>
 
       {/* PROJETOS EM DESTAQUE */}
-      <section className="border-y border-border/60 bg-[color:var(--surface)]">
+      <section className="border-y border-border/60 bg-[color:var(--surface)]/95">
         <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
           <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
             <div>
@@ -232,16 +236,17 @@ function Index() {
                 key={p.slug}
                 to="/projetos/$slug"
                 params={{ slug: p.slug }}
-                className="group overflow-hidden rounded-2xl border border-border bg-card transition hover:border-primary/60"
+                className="group overflow-hidden rounded-2xl border border-border/70 bg-card transition hover:border-primary/60 hover:shadow-[var(--shadow-elevated)]"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
                     src={p.image}
                     alt={p.title}
                     loading="lazy"
+                    decoding="async"
                     width={1280}
                     height={800}
-                    className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                    className="h-full w-full object-cover object-center transition duration-700 group-hover:scale-105"
                   />
                 </div>
                 <div className="p-5">
@@ -331,7 +336,7 @@ function Index() {
 
       {/* CTA */}
       <section className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-primary/15 via-background to-background p-10 sm:p-16">
+        <div className="relative overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-primary/15 via-background to-background p-10 shadow-[var(--shadow-elevated)] sm:p-16">
           <div className="absolute inset-0 bg-grid opacity-30" />
           <div className="relative flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-xl">

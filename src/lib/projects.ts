@@ -1,10 +1,10 @@
-import laboratorioAsset from "@/assets/kbo-laboratorio.jpg.asset.json";
-import corporativoAsset from "@/assets/kbo-sala-reuniao.jpg.asset.json";
-import residencialAsset from "@/assets/kbo-residencial-acabado.jpg.asset.json";
+import laboratorioAsset from "@/assets/kbo-laboratorio.jpg";
+import corporativoAsset from "@/assets/kbo-sala-reuniao.jpg";
+import residencialAsset from "@/assets/kbo-residencial-acabado.jpg";
 
-const laboratorioImg = laboratorioAsset.url;
-const corporativoImg = corporativoAsset.url;
-const residencialImg = residencialAsset.url;
+const laboratorioImg = laboratorioAsset;
+const corporativoImg = corporativoAsset;
+const residencialImg = residencialAsset;
 
 export interface Project {
   slug: string;
