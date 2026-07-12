@@ -13,7 +13,7 @@ import {
   Clock,
   Handshake,
 } from "lucide-react";
-import heroImg from "@/assets/hero.jpg";
+import heroAsset from "@/assets/kbo-banner.png.asset.json";
 import { services } from "@/lib/services";
 import { projects } from "@/lib/projects";
 import { whatsappUrl, PHONE_PRIMARY_DISPLAY } from "@/lib/contact";
@@ -60,11 +60,9 @@ function Index() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src={heroImg}
-            alt="Sala de controle industrial da KBO Sistemas"
-            width={1920}
-            height={1080}
-            className="h-full w-full object-cover opacity-40"
+            src={heroAsset.url}
+            alt="KBO Sistemas — Tecnologia que transforma o seu negócio"
+            className="h-full w-full object-cover opacity-60"
           />
           <div className="absolute inset-0" style={{ background: "var(--gradient-hero)" }} />
           <div className="absolute inset-0 bg-grid opacity-40" />
