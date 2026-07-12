@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { services } from "@/lib/services";
+import kboLogo from "@/assets/kbo-logo-header.png.asset.json";
 
 const navBase =
   "text-sm font-medium text-foreground/80 hover:text-foreground transition-colors";
