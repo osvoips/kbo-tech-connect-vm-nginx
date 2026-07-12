@@ -14,18 +14,12 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link to="/" className="flex items-center gap-2">
-          <span className="grid h-9 w-9 place-items-center rounded-md bg-gradient-to-br from-primary to-primary/70 font-display text-lg font-bold text-primary-foreground shadow-[0_8px_24px_-8px_var(--primary)]">
-            K
-          </span>
-          <span className="flex flex-col leading-tight">
-            <span className="font-display text-base font-semibold tracking-tight">
-              KBO <span className="text-primary">Sistemas</span>
-            </span>
-            <span className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
-              Engenharia & TI
-            </span>
-          </span>
+        <Link to="/" className="flex items-center">
+          <img
+            src={kboLogo.url}
+            alt="KBO Sistemas"
+            className="h-9 w-auto object-contain"
+          />
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
