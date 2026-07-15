@@ -25,7 +25,7 @@ export function SiteFooter() {
           </div>
           <p className="mt-4 max-w-xs text-sm leading-6 text-muted-foreground">
             Execução e integração de sistemas elétricos e especiais — elétrica, sistemas especiais,
-            automação e telecom. Parceiro estratégico: Fujitec Tecnologia.
+            automação e telecom.
           </p>
         </div>
 

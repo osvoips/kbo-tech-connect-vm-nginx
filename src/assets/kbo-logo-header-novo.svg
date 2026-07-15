@@ -1,0 +1,43 @@
+<svg viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="sphereGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00D4FF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0099FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF9500;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Sphere with dots (left side) -->
+  <circle cx="195" cy="24" r="16" fill="url(#sphereGradient)" opacity="0.2" filter="url(#glow)"/>
+  <circle cx="195" cy="24" r="15" fill="none" stroke="url(#sphereGradient)" stroke-width="1"/>
+  
+  <!-- Dots on sphere -->
+  <circle cx="191" cy="18" r="1.2" fill="#FF9500" filter="url(#glow)"/>
+  <circle cx="199" cy="20" r="0.9" fill="#00D4FF"/>
+  <circle cx="194" cy="32" r="1.2" fill="#FF9500"/>
+  <circle cx="202" cy="28" r="0.8" fill="#00D4FF"/>
+  <circle cx="188" cy="26" r="1" fill="#0099FF"/>
+  <circle cx="196" cy="16" r="0.8" fill="#FF9500"/>
+  <circle cx="204" cy="24" r="1.2" fill="#00D4FF" filter="url(--glow)"/>
+  <circle cx="186" cy="20" r="0.9" fill="#0099FF"/>
+  
+  <!-- Orbital rings -->
+  <ellipse cx="195" cy="24" rx="17" ry="12" fill="none" stroke="#00D4FF" stroke-width="0.8" opacity="0.5"/>
+  <ellipse cx="195" cy="24" rx="14" ry="16" fill="none" stroke="#FF9500" stroke-width="0.8" opacity="0.5" transform="rotate(50 195 24)"/>
+  
+  <!-- KBO Text -->
+  <text x="10" y="42" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#0F172A" letter-spacing="-1">KBO</text>
+  
+  <!-- SISTEMAS Text -->
+  <text x="47" y="42" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="300" fill="#0F172A" letter-spacing="0.5">SISTEMAS</text>
+  
+  <!-- Accent line under text -->
+  <line x1="10" y1="48" x2="220" y2="48" stroke="url(#sphereGradient)" stroke-width="1.5" filter="url(#glow)" opacity="0.7"/>
+</svg>

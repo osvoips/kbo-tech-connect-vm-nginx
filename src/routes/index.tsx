@@ -308,32 +308,6 @@ function Index() {
         </div>
       </section>
 
-      {/* PARCEIRO ESTRATÉGICO */}
-      <section className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-3xl border border-border bg-card p-10 sm:p-12">
-          <div className="absolute inset-0 bg-grid opacity-20" />
-          <div className="relative flex flex-col items-start gap-6 lg:flex-row lg:items-center lg:gap-10">
-            <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-primary/15 text-primary">
-              <Handshake size={26} />
-            </span>
-            <div className="flex-1">
-              <div className="text-xs uppercase tracking-[0.2em] text-primary">
-                Parceiro estratégico
-              </div>
-              <h2 className="mt-2 font-display text-2xl font-bold sm:text-3xl">
-                Fujitec Tecnologia
-              </h2>
-              <p className="mt-3 max-w-3xl text-muted-foreground">
-                A KBO atua em parceria com a Fujitec, referência em operações offshore e projetos
-                de alta complexidade. Com atuações complementares, unimos expertise e ampliamos
-                nossa capacidade de entrega em soluções de elétrica e sistemas especiais, com
-                eficiência e alto padrão de qualidade.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* CTA */}
       <section className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-primary/15 via-background to-background p-10 shadow-[var(--shadow-elevated)] sm:p-16">

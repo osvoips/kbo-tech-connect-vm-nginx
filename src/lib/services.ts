@@ -104,7 +104,7 @@ export const services: Service[] = [
   },
   {
     slug: "sdai",
-    title: "SDAI — Detecção e Alarme de Incêndio",
+    title: "Kbo Sistema SDAI — Detecção e Alarme de Incêndio",
     tagline: "Vidas protegidas por sistemas em conformidade",
     short:
       "Projeto, instalação e manutenção de Sistemas de Detecção e Alarme de Incêndio conforme NBR 17240 e IT-CBPMESP.",
@@ -119,10 +119,11 @@ export const services: Service[] = [
     ],
     image: sdaiImg,
     icon: "shield",
+    featured: true,
   },
   {
     slug: "manutencao-residencial",
-    title: "Manutenção Residencial",
+    title: "KBO Manutenção Residencial",
     tagline: "Sua casa segura e funcionando 100%",
     short:
       "Serviços elétricos, hidráulicos e de automação residencial com atendimento rápido e profissionais qualificados.",
@@ -137,6 +138,7 @@ export const services: Service[] = [
     ],
     image: manutencaoImg,
     icon: "home",
+    featured: true,
   },
 ];
 

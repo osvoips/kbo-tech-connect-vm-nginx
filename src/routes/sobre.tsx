@@ -103,8 +103,7 @@ function SobrePage() {
             Excelência em cada etapa do projeto.
           </h2>
           <p className="mt-4 max-w-3xl text-muted-foreground">
-            Atuamos com excelência na implantação e implementação de sistemas elétricos e
-            especiais, entregando qualidade, segurança e tecnologia em todas as etapas.
+            Somos uma empresa comprometida em oferecer soluções completas em sistemas elétricos e especiais, unindo engenharia, inovação e tecnologia para atender às mais diversas necessidades do mercado.
           </p>
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
@@ -160,26 +159,6 @@ function SobrePage() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      {/* PARCEIRO */}
-      <section className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-border bg-card p-10">
-          <div className="flex flex-col items-start gap-6 lg:flex-row lg:items-center lg:gap-10">
-            <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-primary/15 text-primary">
-              <Handshake size={26} />
-            </span>
-            <div className="flex-1">
-              <div className="text-xs uppercase tracking-[0.2em] text-primary">Parceiro estratégico</div>
-              <h2 className="mt-2 font-display text-2xl font-bold">Fujitec Tecnologia</h2>
-              <p className="mt-3 max-w-3xl text-muted-foreground">
-                Parceria com a Fujitec, referência em operações offshore e projetos de alta
-                complexidade. Com atuações complementares, unimos expertise e ampliamos a
-                capacidade de entrega em elétrica e sistemas especiais.
-              </p>
-            </div>
-          </div>
         </div>
       </section>
     </>

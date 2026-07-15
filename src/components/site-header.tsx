@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { services } from "@/lib/services";
-import kboLogo from "@/assets/kbo-logo-header.png";
+import kboLogoFull from "@/assets/kbo-logo-full.png";
 
 const navBase =
   "text-sm font-medium text-foreground/80 hover:text-foreground transition-colors";
@@ -12,13 +12,13 @@ export function SiteHeader() {
   const [servicesOpen, setServicesOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-40 border-b border-border/60 bg-header-circuits backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link to="/" className="flex items-center">
+        <Link to="/" className="flex items-center h-full">
           <img
-            src={kboLogo}
+            src={kboLogoFull}
             alt="KBO Sistemas"
-            className="h-9 w-auto object-contain drop-shadow-sm"
+            className="h-16 w-auto object-contain"
             decoding="async"
           />
         </Link>
@@ -41,7 +41,20 @@ export function SiteHeader() {
             {servicesOpen && (
               <div className="absolute left-1/2 top-full w-80 -translate-x-1/2 pt-3">
                 <div className="rounded-xl border border-border bg-card p-2 shadow-[var(--shadow-elevated)]">
-                  {services.map((s) => (
+                  {services.filter(s => s.featured).map((s) => (
+                    <Link
+                      key={s.slug}
+                      to="/servicos/$slug"
+                      params={{ slug: s.slug }}
+                      className="block rounded-lg px-3 py-2 text-sm hover:bg-secondary"
+                    >
+                      <div className="font-medium text-foreground">{s.title}</div>
+                      <div className="text-xs text-muted-foreground">{s.tagline}</div>
+                    </Link>
+                  ))}
+                  <div className="border-t border-border/60 my-2" />
+                  <div className="px-3 py-1 text-xs uppercase tracking-widest text-muted-foreground font-semibold">Outros</div>
+                  {services.filter(s => !s.featured).map((s) => (
                     <Link
                       key={s.slug}
                       to="/servicos/$slug"
@@ -92,7 +105,20 @@ export function SiteHeader() {
               Início
             </Link>
             <div className="px-2 pt-2 text-xs uppercase tracking-widest text-muted-foreground">Serviços</div>
-            {services.map((s) => (
+            {services.filter(s => s.featured).map((s) => (
+              <Link
+                key={s.slug}
+                to="/servicos/$slug"
+                params={{ slug: s.slug }}
+                className="rounded px-2 py-2 text-sm hover:bg-secondary"
+                onClick={() => setOpen(false)}
+              >
+                {s.title}
+              </Link>
+            ))}
+            <div className="border-t border-border/60 my-2 mx-2" />
+            <div className="px-2 text-xs uppercase tracking-widest text-muted-foreground">Outros</div>
+            {services.filter(s => !s.featured).map((s) => (
               <Link
                 key={s.slug}
                 to="/servicos/$slug"
