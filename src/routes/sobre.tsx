@@ -98,7 +98,7 @@ function SobrePage() {
       {/* PILARES */}
       <section className="border-y border-border/60 bg-[color:var(--surface)]">
         <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-          <div className="text-xs uppercase tracking-[0.2em] text-primary">Padrão KBO</div>
+          <div className="text-xs uppercase tracking-[0.2em] text-primary">Padrão KBO Sistemas</div>
           <h2 className="mt-3 font-display text-3xl font-bold sm:text-4xl">
             Excelência em cada etapa do projeto.
           </h2>
@@ -113,8 +113,8 @@ function SobrePage() {
               ["Compromisso", "Entrega no prazo, com eficiência e responsabilidade."],
               ["Foco na execução", "Organização e planejamento em todas as etapas."],
               ["Equipe qualificada", "Profissionais capacitados e experientes em campo."],
-              ["Padrão KBO", "Compromisso com a excelência e a satisfação do cliente."],
-              ["Conexão · Confiança · Resultados", "O que a KBO entrega em cada obra."],
+              ["Padrão KBO Sistemas", "Compromisso com a excelência e a satisfação do cliente."],
+              ["Conexão · Confiança · Resultados", "O que a KBO Sistemas entrega em cada obra."],
             ].map(([title, desc]) => (
               <li key={title} className="rounded-xl border border-border bg-background/60 p-5">
                 <div className="flex items-start gap-3">
@@ -139,7 +139,7 @@ function SobrePage() {
           </h2>
           <p className="mt-4 text-muted-foreground">
             Somos especializados em cada uma das áreas em que atuamos — do painel de comando ao
-            último ponto de rede. Isso significa que ao contratar a KBO, você tem à disposição
+            último ponto de rede. Isso significa que ao contratar a KBO Sistemas, você tem à disposição
             uma equipe técnica que projeta, executa e mantém.
           </p>
         </div>

@@ -219,7 +219,7 @@ function Index() {
             <div>
               <div className="text-xs uppercase tracking-[0.2em] text-primary">Portfólio</div>
               <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold sm:text-4xl">
-                Algumas das obras executadas pela KBO.
+                Algumas das obras executadas pela KBO Sistemas.
               </h2>
             </div>
             <Link

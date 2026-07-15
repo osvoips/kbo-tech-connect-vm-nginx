@@ -104,7 +104,7 @@ export const services: Service[] = [
   },
   {
     slug: "sdai",
-    title: "Kbo Sistema SDAI — Detecção e Alarme de Incêndio",
+    title: "KBO Sistemas SDAI — Detecção e Alarme de Incêndio",
     tagline: "Vidas protegidas por sistemas em conformidade",
     short:
       "Projeto, instalação e manutenção de Sistemas de Detecção e Alarme de Incêndio conforme NBR 17240 e IT-CBPMESP.",
@@ -123,7 +123,7 @@ export const services: Service[] = [
   },
   {
     slug: "manutencao-residencial",
-    title: "KBO Manutenção Residencial",
+    title: "KBO Sistemas Manutenção Residencial",
     tagline: "Sua casa segura e funcionando 100%",
     short:
       "Serviços elétricos, hidráulicos e de automação residencial com atendimento rápido e profissionais qualificados.",

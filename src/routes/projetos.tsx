@@ -31,7 +31,7 @@ function ProjetosPage() {
         <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
           <div className="text-xs uppercase tracking-[0.2em] text-primary">Portfólio técnico</div>
           <h1 className="mt-3 max-w-3xl font-display text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
-            Algumas das obras <span className="text-gradient-brand">executadas</span> pela KBO.
+            Algumas das obras <span className="text-gradient-brand">executadas</span> pela KBO Sistemas.
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-foreground/80">
             Soluções completas em sistemas elétricos e especiais, com excelência em cada detalhe —
@@ -61,7 +61,7 @@ function ProjetosPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-card via-card/20 to-transparent" />
                 <div className="absolute left-4 top-4 rounded-md bg-primary/90 px-2 py-1 text-[10px] font-semibold uppercase tracking-widest text-primary-foreground">
-                  Case KBO
+                  Case KBO Sistemas
                 </div>
               </div>
               <div className="p-6">

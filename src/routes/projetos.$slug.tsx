@@ -157,7 +157,7 @@ function ProjectPage() {
                 <ArrowRight size={16} />
               </Link>
               <a
-                href={whatsappUrl(`Olá KBO! Quero conversar sobre um projeto similar a "${project.title}".`)}
+                href={whatsappUrl(`Olá KBO Sistemas! Quero conversar sobre um projeto similar a "${project.title}".`)}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-md border border-border bg-background/40 px-4 py-3 font-semibold hover:bg-background/70"
