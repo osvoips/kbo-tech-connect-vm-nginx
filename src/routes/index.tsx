@@ -277,9 +277,9 @@ function Index() {
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
         <div className="grid gap-14 lg:grid-cols-2">
           <div>
-            <div className="text-xs uppercase tracking-[0.2em] text-primary">Por que a KBO</div>
+            <div className="text-xs uppercase tracking-[0.2em] text-primary">Por que a KBO Sistemas</div>
             <h2 className="mt-3 font-display text-3xl font-bold sm:text-4xl">
-              Padrão KBO em cada obra.
+              Padrão KBO Sistemas em cada obra.
             </h2>
             <p className="mt-5 text-muted-foreground">
               Trabalhamos com clientes que não podem improvisar — indústrias, laboratórios,
